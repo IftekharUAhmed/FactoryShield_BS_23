@@ -1,0 +1,15 @@
+C:\OpenSpec-Project\src\backend\FactoryShield.Application\bin\Debug\net10.0\FactoryShield.Application.deps.json
+C:\OpenSpec-Project\src\backend\FactoryShield.Application\bin\Debug\net10.0\FactoryShield.Application.dll
+C:\OpenSpec-Project\src\backend\FactoryShield.Application\bin\Debug\net10.0\FactoryShield.Application.pdb
+C:\OpenSpec-Project\src\backend\FactoryShield.Application\bin\Debug\net10.0\FactoryShield.Domain.dll
+C:\OpenSpec-Project\src\backend\FactoryShield.Application\bin\Debug\net10.0\FactoryShield.Domain.pdb
+C:\OpenSpec-Project\src\backend\FactoryShield.Application\obj\Debug\net10.0\FactoryShield.Application.csproj.AssemblyReference.cache
+C:\OpenSpec-Project\src\backend\FactoryShield.Application\obj\Debug\net10.0\FactoryShield.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\OpenSpec-Project\src\backend\FactoryShield.Application\obj\Debug\net10.0\FactoryShield.Application.AssemblyInfoInputs.cache
+C:\OpenSpec-Project\src\backend\FactoryShield.Application\obj\Debug\net10.0\FactoryShield.Application.AssemblyInfo.cs
+C:\OpenSpec-Project\src\backend\FactoryShield.Application\obj\Debug\net10.0\FactoryShield.Application.csproj.CoreCompileInputs.cache
+C:\OpenSpec-Project\src\backend\FactoryShield.Application\obj\Debug\net10.0\FactoryS.EA6D267E.Up2Date
+C:\OpenSpec-Project\src\backend\FactoryShield.Application\obj\Debug\net10.0\FactoryShield.Application.dll
+C:\OpenSpec-Project\src\backend\FactoryShield.Application\obj\Debug\net10.0\refint\FactoryShield.Application.dll
+C:\OpenSpec-Project\src\backend\FactoryShield.Application\obj\Debug\net10.0\FactoryShield.Application.pdb
+C:\OpenSpec-Project\src\backend\FactoryShield.Application\obj\Debug\net10.0\ref\FactoryShield.Application.dll

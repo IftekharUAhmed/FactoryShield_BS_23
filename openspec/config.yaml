@@ -1,0 +1,15 @@
+schema: spec-driven
+
+context: |
+  Project: FactoryShield Incident Management System
+  Tech stack: .NET 10 Web API, React, TypeScript, PostgreSQL, Entity Framework Core
+  Architecture: Clean Architecture (Domain, Application, Infrastructure, API)
+  Methodology: GHD (OpenSpec)
+  Domain: Enterprise Factory Incident Monitoring & Governance
+
+rules:
+  proposal:
+    - Keep proposals aligned with FactoryShield_Monitoring_Governance_Spec_v1.2_Final_Release.md
+  tasks:
+    - Break tasks into chunks of max 2 hours
+    - Always consider role-based access control (RBAC) and strict audit logging

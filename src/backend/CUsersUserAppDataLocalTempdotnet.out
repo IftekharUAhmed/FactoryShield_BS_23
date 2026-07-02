@@ -1,0 +1,12 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  FactoryShield.Domain -> C:\OpenSpec-Project\src\backend\FactoryShield.Domain\bin\Debug\net10.0\FactoryShield.Domain.dll
+  FactoryShield.Application -> C:\OpenSpec-Project\src\backend\FactoryShield.Application\bin\Debug\net10.0\FactoryShield.Application.dll
+  FactoryShield.Infrastructure -> C:\OpenSpec-Project\src\backend\FactoryShield.Infrastructure\bin\Debug\net10.0\FactoryShield.Infrastructure.dll
+  FactoryShield.Api -> C:\OpenSpec-Project\src\backend\FactoryShield.Api\bin\Debug\net10.0\FactoryShield.Api.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:07.98

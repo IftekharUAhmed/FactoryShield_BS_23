@@ -1,0 +1,11 @@
+C:\OpenSpec-Project\src\backend\FactoryShield.Domain\bin\Debug\net10.0\FactoryShield.Domain.deps.json
+C:\OpenSpec-Project\src\backend\FactoryShield.Domain\bin\Debug\net10.0\FactoryShield.Domain.dll
+C:\OpenSpec-Project\src\backend\FactoryShield.Domain\bin\Debug\net10.0\FactoryShield.Domain.pdb
+C:\OpenSpec-Project\src\backend\FactoryShield.Domain\obj\Debug\net10.0\FactoryShield.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\OpenSpec-Project\src\backend\FactoryShield.Domain\obj\Debug\net10.0\FactoryShield.Domain.AssemblyInfoInputs.cache
+C:\OpenSpec-Project\src\backend\FactoryShield.Domain\obj\Debug\net10.0\FactoryShield.Domain.AssemblyInfo.cs
+C:\OpenSpec-Project\src\backend\FactoryShield.Domain\obj\Debug\net10.0\FactoryShield.Domain.csproj.CoreCompileInputs.cache
+C:\OpenSpec-Project\src\backend\FactoryShield.Domain\obj\Debug\net10.0\FactoryShield.Domain.dll
+C:\OpenSpec-Project\src\backend\FactoryShield.Domain\obj\Debug\net10.0\refint\FactoryShield.Domain.dll
+C:\OpenSpec-Project\src\backend\FactoryShield.Domain\obj\Debug\net10.0\FactoryShield.Domain.pdb
+C:\OpenSpec-Project\src\backend\FactoryShield.Domain\obj\Debug\net10.0\ref\FactoryShield.Domain.dll
